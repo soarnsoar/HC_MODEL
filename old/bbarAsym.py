@@ -54,7 +54,7 @@ class bbarAsym(PhysicsModel):
                 scale='r_b_Under_m4.5'
             elif 'logx_m4.5_To_m3.5' in process:
                 scale='r_b_m4.5_To_m3.5'
-        elif 'DYbplus' in process
+        elif 'DYbplus' in process:
             print("DY b+")
             if 'logx_Over_m3.5' in process:
                 scale='r_bbar_Over_m3.5'
