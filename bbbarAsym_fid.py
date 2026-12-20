@@ -164,7 +164,7 @@ class bbbarAsym(PhysicsModel):
                 for era in dict_ratio_xsec_nom[rapitiy_bin][ch]:
                     Rname='R'+ch+era+rapitiy_bin
                     this_R=str(dict_ratio_xsec_nom[rapitiy_bin][ch][era])
-                    self.modelBuilder.factory_( f'expr::{Rname}(\"{this_R}\", C)')
+                    self.modelBuilder.factory_( f'expr::{Rname}(\"{this_R}\", C_{rapitiy_bin})')
                     ## So, r_bbar/Rfractor_bbar = C(1+A_b)
                     ## So, r_b/Rfractor_b = C(1-A_b)
                     Rfactorbbar_Name='Rfac_bbar'+ch+era+rapitiy_bin
