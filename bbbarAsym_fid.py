@@ -160,8 +160,8 @@ class bbbarAsym(PhysicsModel):
 
             POI_LIST.append(f'A_b_{rapitiy_bin}')
             ##---define R--##
-            for ch in dict_ratio_xsec_nom:
-                for era in dict_ratio_xsec_nom[ch]:
+            for ch in dict_ratio_xsec_nom[rapitiy_bin]:
+                for era in dict_ratio_xsec_nom[rapitiy_bin][ch]:
                     Rname='R'+ch+era+rapitiy_bin
                     this_R=str(dict_ratio_xsec_nom[rapitiy_bin][ch][era])
                     self.modelBuilder.factory_( f'expr::{Rname}(\"{this_R}\", C)')
