@@ -189,8 +189,8 @@ class bbbarAsym(PhysicsModel):
                     
                     this_r_bbar = "@0*@1*(1.+@2)" ## @0 = C / @1 = Rfactorbbar_Name / @2=A_b
                     this_r_b     = "@0*@1*(1.-@2)" ## @0 = C / @1 = Rfactorb_Name    / @2=A_b
-                    self.modelBuilder.factory_( f'expr::{r_bbar_name}(\"{this_r_bbar}\", C,{Rfactorbbar_Name},A_b)')
-                    self.modelBuilder.factory_( f'expr::{r_b_name}(\"{this_r_b}\", C,{Rfactorb_Name},A_b)')
+                    self.modelBuilder.factory_( f'expr::{r_bbar_name}(\"{this_r_bbar}\", C_{rapitiy_bin},{Rfactorbbar_Name},A_b_{rapitiy_bin})')
+                    self.modelBuilder.factory_( f'expr::{r_b_name}(\"{this_r_b}\", C_{rapitiy_bin},{Rfactorb_Name},A_b_{rapitiy_bin})')
 
 
 
