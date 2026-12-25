@@ -29,7 +29,7 @@ class bbbarAsym(PhysicsModel):
 
         self.modelBuilder.factory_( 'expr::r_bbbar(\"@0*@1\", r_bbar,r_b)')
         self.modelBuilder.factory_( 'expr::r_bb(\"@0*@0\", r_b)')
-        self.modelBuilder.factory_( 'expr::r_bbbarbbar(\"@0*@0\", r_bbar)')        
+        self.modelBuilder.factory_( 'expr::r_bbarbbar(\"@0*@0\", r_bbar)')        
 
 
         
@@ -67,7 +67,7 @@ class bbbarAsym(PhysicsModel):
         elif process.endswith('_bbar'):
             scale='r_bbar'
         elif process.endswith('_b'):
-            scale='r_b':
+            scale='r_b'
             
         print(process,scale)
         return scale
