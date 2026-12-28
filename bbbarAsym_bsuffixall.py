@@ -73,7 +73,7 @@ class bbbarAsym(PhysicsModel):
             'bbarlogx_-3.5To0',
             'bbarlogx_-4.5To-3.5',
             'bbarlogx_-InfTo-4.5',
-        }
+        ]
         for xregion in dict_x_count:
             this_n=process.count(xregion)
             if this_n==1:
