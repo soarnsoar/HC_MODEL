@@ -42,10 +42,24 @@ class bbbarAsym(PhysicsModel):
 
         for S1 in LIST_XSUFFIX:
             for S2 in LIST_XSUFFIX:
-                self.modelBuilder.factory_( f'expr::r_b_{S1}_bbar_{S2}(\"@0*@1\", r_b_{S1},r_bbar_{S2})')
-                self.modelBuilder.factory_( f'expr::r_b_{S1}_b_{S2}(\"@0*@1\", r_b_{S1}, r_b_{S2})')
-                self.modelBuilder.factory_( f'expr::r_bbar_{S1}_bbar_{S2}(\"@0*@1\", r_bbar_{S1}, r_bbar_{S2})')        
+                self.modelBuilder.factory_(
+                    f'expr::r_b_{S1}_bbar_{S2}("@0*@1", r_b_{S1}, r_bbar_{S2})'
+                )
 
+                if S1 == S2:
+                    self.modelBuilder.factory_(
+                        f'expr::r_b_{S1}_b_{S2}("@0*@0", r_b_{S1})'
+                    )
+                    self.modelBuilder.factory_(
+                        f'expr::r_bbar_{S1}_bbar_{S2}("@0*@0", r_bbar_{S1})'
+                    )
+                else:
+                    self.modelBuilder.factory_(
+                        f'expr::r_b_{S1}_b_{S2}("@0*@1", r_b_{S1}, r_b_{S2})'
+                    )
+                    self.modelBuilder.factory_(
+                        f'expr::r_bbar_{S1}_bbar_{S2}("@0*@1", r_bbar_{S1}, r_bbar_{S2})'
+                    )
 
         
 
